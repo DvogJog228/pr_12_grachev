@@ -1,0 +1,10 @@
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\bin\Debug\pr_12_grachev.exe.config
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\bin\Debug\pr_12_grachev.exe
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\bin\Debug\pr_12_grachev.pdb
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.csproj.AssemblyReference.cache
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.Form1.resources
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.Properties.Resources.resources
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.csproj.GenerateResource.cache
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.csproj.CoreCompileInputs.cache
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.exe
+C:\Users\305-11\Desktop\Грачев\pr_12_grachev\obj\Debug\pr_12_grachev.pdb
